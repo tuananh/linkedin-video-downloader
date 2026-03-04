@@ -1,0 +1,13 @@
+{
+  "name": "linkedin-video-downloader",
+  "version": "0.1.0",
+  "description": "Simple web server to download videos from LinkedIn using yt-dlp",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "fastify": "^5.7.4"
+  }
+}
